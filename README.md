@@ -10,6 +10,13 @@ Questo progetto è non ufficiale ed è pensato esclusivamente per uso personale 
 
 Chi installa o utilizza il server si assume integralmente la responsabilità del suo impiego, della custodia delle proprie credenziali e del rispetto di termini di servizio, leggi e regolamenti applicabili. Gli autori e i contributori non assumono alcuna responsabilità per usi impropri, danni, perdite di dati o conseguenze derivanti dall'uso del progetto.
 
+## Licenza, sicurezza e contributi
+
+Il progetto usa una [licenza per uso personale e privato](LICENSE): non è una licenza open source e non autorizza uso commerciale, rivendita o aggiramento dei controlli del sito.
+
+- Per contribuire, leggi [CONTRIBUTING.md](CONTRIBUTING.md).
+- Per segnalazioni di sicurezza o esposizioni di dati, segui [SECURITY.md](SECURITY.md) e non pubblicare segreti nelle issue.
+
 ## Requisiti
 
 - Windows

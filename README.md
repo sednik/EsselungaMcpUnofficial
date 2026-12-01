@@ -6,9 +6,11 @@ Il catalogo è interrogato in sola lettura. Il carrello usa una sessione HTTP lo
 
 ## Uso personale e privacy
 
-Questo progetto è non ufficiale ed è pensato esclusivamente per uso personale e privato, sul proprio account Esselunga. Non è affiliato, approvato né supportato da Esselunga e non intende arrecare danno, offesa o pregiudizio a Esselunga, ai suoi servizi o ai suoi utenti. Usa esclusivamente dati e credenziali del proprietario dell'account, non raccoglie né condivide informazioni di terzi e non deve essere usato per aggirare controlli, limitazioni o misure di sicurezza del sito.
+Questo progetto è non ufficiale ed è pensato esclusivamente per uso personale e privato, sul proprio account Esselunga. Non è affiliato, approvato né supportato da Esselunga e non intende arrecare danno, offesa o pregiudizio a Esselunga, ai suoi servizi o ai suoi utenti. Il nome “Esselunga” è usato esclusivamente per identificare il servizio con cui il software interagisce; il progetto non usa loghi o branding Esselunga e non deve essere presentato come affiliato, approvato o sponsorizzato da Esselunga. Usa esclusivamente dati e credenziali del proprietario dell'account, non raccoglie né condivide informazioni di terzi e non deve essere usato per aggirare controlli, limitazioni o misure di sicurezza del sito.
 
-Chi installa o utilizza il server si assume integralmente la responsabilità del suo impiego, della custodia delle proprie credenziali e del rispetto di termini di servizio, leggi e regolamenti applicabili. Gli autori e i contributori non assumono alcuna responsabilità per usi impropri, danni, perdite di dati o conseguenze derivanti dall'uso del progetto.
+Chi installa o utilizza il server si assume integralmente la responsabilità del suo impiego, della custodia delle proprie credenziali e del rispetto di termini di servizio, leggi e regolamenti applicabili. Gli autori e i contributori non assumono alcuna responsabilità per usi impropri, danni, perdite di dati o conseguenze derivanti dall'uso del progetto, nella massima misura consentita dalla legge applicabile.
+
+> Questi avvisi definiscono lo scopo del progetto, ma non sostituiscono una consulenza legale. Chi intende distribuire, adattare o usare il software fuori dall'ambito personale dovrebbe ottenere una valutazione professionale indipendente.
 
 ## Licenza, sicurezza e contributi
 

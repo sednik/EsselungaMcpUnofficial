@@ -16,6 +16,7 @@
 - Valore normalizzato nelle promo a valore nullo: per una sola promo di riga viene esposto lo sconto calcolato negativo.
 - Tool `get_delivery_slots` per consultare in sola lettura date, orari, prezzi e disponibilità di consegna/ritiro.
 - Documenti `LICENSE`, `CONTRIBUTING.md` e `SECURITY.md` per uso personale, contributi e segnalazioni responsabili.
+- Rafforzati gli avvisi su assenza di affiliazione, uso descrittivo del nome Esselunga e limiti di responsabilità consentiti dalla legge.
 
 ## 1.0.0 — 2026-11-25
 
